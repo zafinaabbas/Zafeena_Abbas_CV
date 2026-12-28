@@ -4,7 +4,7 @@ Welcome! This repository hosts my current curriculum vitae.
 
 ## 📄 View / Download
 - **Word Document:** [Zafeena_Abbas_CV.docx](./Zafeena_Abbas_CV.docx)
-- - **PDF Version:** [Zafeena_Abbas_CV.pdf](./Zafeena_Abbas_CV.pdf)
+- **PDF Version:** [Zafeena_Abbas_CV.pdf](./Zafeena_Abbas_CV.pdf)
 
 ## 👋 About Me
 CompTIA A+ certified IT Support and Junior SOC Analyst with an MSc in Forensic Science (Digital Forensics), 
